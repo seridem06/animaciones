@@ -16,6 +16,21 @@
 			path = ProyectoAnimaciones;
 			sourceTree = "<group>";
 		};
+		01712ED62FE1031300C55AB2 /* Vista */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Vista;
+			sourceTree = "<group>";
+		};
+		01712ED72FE1032800C55AB2 /* Modelo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Modelo;
+			sourceTree = "<group>";
+		};
+		01712ED82FE1033800C55AB2 /* Recursos */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Recursos;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -32,6 +47,9 @@
 		01712EB92FE101F600C55AB2 = {
 			isa = PBXGroup;
 			children = (
+				01712ED82FE1033800C55AB2 /* Recursos */,
+				01712ED72FE1032800C55AB2 /* Modelo */,
+				01712ED62FE1031300C55AB2 /* Vista */,
 				01712EC42FE101F600C55AB2 /* ProyectoAnimaciones */,
 				01712EC32FE101F600C55AB2 /* Products */,
 			);
@@ -62,6 +80,9 @@
 			);
 			fileSystemSynchronizedGroups = (
 				01712EC42FE101F600C55AB2 /* ProyectoAnimaciones */,
+				01712ED62FE1031300C55AB2 /* Vista */,
+				01712ED72FE1032800C55AB2 /* Modelo */,
+				01712ED82FE1033800C55AB2 /* Recursos */,
 			);
 			name = ProyectoAnimaciones;
 			packageProductDependencies = (
